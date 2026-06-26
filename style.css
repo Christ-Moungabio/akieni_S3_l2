@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e2d1e2;
+    text-align: center;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.carte {
+    display: inline-block;
+    text-align: left;
+    margin-top: 90px;
+    width: 400px;
+}
+
+.zone-image {
+    background-color: #9b759b;
+    border-radius: 20px 20px 0 0;
+    height: 360px;
+    position: relative;
+    line-height: 360px;
+    text-align: center;
+}
+
+ 
+
+.zone-image img {
+    max-width: 80%;
+    vertical-align: middle;
+}
+
+.zone-infos {
+    background-color: #ffffff;
+    border-radius: 20px;
+    margin-top: -20px;
+    padding: 20px;
+    position: relative;
+}
+
+.titre {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.options {
+    list-style: none;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.options li {
+    display: inline-block;
+    padding: 8px 12px;
+    border: 1px solid #000000;
+    border-radius: 10px;
+    margin-right: 5px;
+}
+
+.description {
+    font-size: 14px;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+.zone-achat {
+    font-size: 0;
+}
+
+.bloc-prix, .bouton-achat {
+    display: inline-block;
+    width: 50%;
+    vertical-align: middle;
+}
+
+.texte-prix {
+    display: block;
+    font-size: 12px;
+    color: #757575;
+}
+
+.valeur-prix {
+    display: block;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.bouton-achat {
+    padding: 12px 24px;
+    border-radius: 10px;
+    border: none;
+    background-color: #7b217b;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    text-align: center;
+}
